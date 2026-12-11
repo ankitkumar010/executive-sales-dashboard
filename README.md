@@ -16,7 +16,7 @@ An interactive Executive Sales Dashboard was developed to monitor business perfo
 
 ## Dashboard Preview
 
-![Executive Sales Dashboard](Screenshots/Executive_Dashboard.png)
+![Executive Sales Dashboard](Screenshot 2026-12-11 025015.png)
 
 ## Key Performance Indicators (KPIs)
 
